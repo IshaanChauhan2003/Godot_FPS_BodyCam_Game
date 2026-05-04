@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b6awlixyu6jla"]
+
+[ext_resource type="Script" uid="uid://x4d0m7xpisny" path="res://Scripts/Player.gd" id="1_87sq3"]
+[ext_resource type="Script" uid="uid://d2vxr076646n4" path="res://Scripts/Weapon.gd" id="2_a8bx4"]
+[ext_resource type="PackedScene" uid="uid://ibfq5idpf24e" path="res://Player/playerArms.glb" id="3_bc3df"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xx"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xx"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.2
+
+[node name="Player" type="CharacterBody3D" unique_id=1276963687]
+script = ExtResource("1_87sq3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=307947297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_xx")
+
+[node name="ChestPivot" type="Node3D" parent="." unique_id=1976882253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+
+[node name="Camera3D" type="Camera3D" parent="ChestPivot" unique_id=1326772735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18988729, 0)
+fov = 72.6099
+
+[node name="Weapon" type="Node3D" parent="ChestPivot/Camera3D" unique_id=1568440620]
+transform = Transform3D(0.536, 0, 0, 0, 0.536, 0, 0, 0, 0.536, -0.18665314, 0.054548264, -0.08102536)
+script = ExtResource("2_a8bx4")
+
+[node name="playerArms" parent="ChestPivot/Camera3D/Weapon" unique_id=1849109920 instance=ExtResource("3_bc3df")]
+transform = Transform3D(-1, 0, -8.74228e-08, 6.463555e-09, 0.99726313, -0.073934436, 8.718354e-08, -0.073934436, -0.99726313, 0, -1.6131761, 0.2)
+
+[node name="BodyCamLight" type="Node3D" parent="ChestPivot/Camera3D" unique_id=1032934164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07899876, -0.100000024, 0.6989563)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ChestPivot/Camera3D/BodyCamLight" unique_id=1003297377]
+transform = Transform3D(1, 0, 0, 0, -1.22328e-08, 0.99999994, 0, -0.27985376, -4.3711395e-08, 0, 0, -0.6545708)
+mesh = SubResource("CylinderMesh_xx")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="ChestPivot/Camera3D/BodyCamLight" unique_id=1164766593]
+light_color = Color(1, 1, 0.78431374, 1)
+light_energy = 2.5
+light_size = 0.2
+distance_fade_enabled = true
+distance_fade_length = 50.0
+spot_range = 25.34768
+spot_angle = 8.364097
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=826242368]
+
+[node name="Crosshair" type="ColorRect" parent="HUD" unique_id=2101180595]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

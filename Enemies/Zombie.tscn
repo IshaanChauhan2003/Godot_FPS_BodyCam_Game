@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dw25apxap1awt"]
+
+[ext_resource type="Script" uid="uid://cxi4qky4y3xj5" path="res://Scripts/Zombie.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://dgj10ah4frxvk" path="res://Enemies/Zombie Idle.fbx" id="2_visuals"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+height = 1.8
+
+[node name="Zombie" type="CharacterBody3D" unique_id=1718976059 groups=["enemy"]]
+script = ExtResource("1_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1815503721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="Visuals" parent="." unique_id=1833408372 instance=ExtResource("2_visuals")]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1748859241]
+path_desired_distance = 0.5
+target_desired_distance = 0.5
+path_height_offset = 0.1

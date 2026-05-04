@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://o2e7t2hsmt1l"]
+
+[ext_resource type="Script" path="res://slot.gd" id="1_dsn3v"]
+[ext_resource type="Script" path="res://inventory_ui.gd" id="1_xlonu"]
+
+[node name="InventoryUi" type="Control" unique_id=717533373]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_xlonu")
+
+[node name="Panel" type="Panel" parent="." unique_id=568498411]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 230.0
+offset_right = 804.0
+offset_bottom = 430.0
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=1666646405]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 200.0
+columns = 4
+
+[node name="Slot" type="Panel" parent="Panel/GridContainer" unique_id=396396897]
+layout_mode = 2
+script = ExtResource("1_dsn3v")
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot" unique_id=1906781331]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot/Icon" unique_id=589036441]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot8" type="Panel" parent="Panel/GridContainer" unique_id=1949123566]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot8" unique_id=168613600]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot8/Icon" unique_id=850677456]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot7" type="Panel" parent="Panel/GridContainer" unique_id=1080367568]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot7" unique_id=1363788973]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot7/Icon" unique_id=463904883]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot6" type="Panel" parent="Panel/GridContainer" unique_id=863178746]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot6" unique_id=153171784]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot6/Icon" unique_id=438155620]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot5" type="Panel" parent="Panel/GridContainer" unique_id=1974747762]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot5" unique_id=685216009]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot5/Icon" unique_id=785570822]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot4" type="Panel" parent="Panel/GridContainer" unique_id=550467175]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot4" unique_id=408076674]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot4/Icon" unique_id=157210701]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot3" type="Panel" parent="Panel/GridContainer" unique_id=1588401805]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot3" unique_id=774967273]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot3/Icon" unique_id=73764445]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Slot2" type="Panel" parent="Panel/GridContainer" unique_id=1028023265]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Panel/GridContainer/Slot2" unique_id=1623097411]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Count" type="Label" parent="Panel/GridContainer/Slot2/Icon" unique_id=808644963]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 2
